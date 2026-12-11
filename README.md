@@ -38,9 +38,7 @@ Event History provides visibility into recorded management events and allows act
 
 ### Screenshots
 
-![CloudTrail Event History](screenshots/01-cloudtrail-event-history.png)
-
-![Management Events](screenshots/02-management-events.png)
+![CloudTrail Event History](screenshot/01-cloudtrail-event-history.png)
 
 ## 2. Investigating AWS Management Events
 
@@ -68,15 +66,17 @@ During the investigation, I examined important fields such as:
 
 ### Screenshots
 
-![AssumeRole Event Details](screenshots/03-event-details.png)
+![AssumeRole Event Details](screenshot/02-assume-role-event-details.png)
 
-![Create Security Group Event](screenshots/04-create-security-group-event.png)
+![Create Security Group Event](screenshot/04-create-security-group-event.png)
 
-![Authorize Security Group Ingress](screenshots/05-authorize-security-group-ingress.png)
+![Create Security Group Event json](screenshot/04-create-security-group-event-json.png)
 
-![Authorize Security Group Egress](screenshots/06-authorize-security-group-egress.png)
+![Authorize Security Group Ingress](screenshot/05-authorize-security-group-ingress.png)
 
-![Revoke Security Group Ingress](screenshots/07-revoke-security-group-ingress.png)
+![Authorize Security Group Egress](screenshot/06-authorize-security-group-egress.png)
+
+![Revoke Security Group Ingress](screenshot/07-revoke-security-group-ingress.png)
 
 ## 3. Monitoring EC2 Instance Activities
 
@@ -88,9 +88,9 @@ These events contain request and response information that helps identify the op
 
 ### Screenshots
 
-![Stop EC2 Instances](screenshots/08-stop-instances-event.png)
+![Stop EC2 Instances](screenshot/08-stop-instances-event.png)
 
-![Start EC2 Instances](screenshots/09-start-instances-event.png)
+![Start EC2 Instances](screenshot/09-start-instances-event.png)
 
 ## 4. Creating and Configuring a CloudTrail Trail
 
@@ -114,9 +114,9 @@ I then created the trail and verified that logging was enabled.
 
 ### Screenshots
 
-![CloudTrail Trail Configuration](screenshots/10-cloudtrail-trail-configuration.png)
+![CloudTrail Trail Configuration](screenshot/10-cloudtrail-trail-configuration.png)
 
-![CloudTrail Trail Created](screenshots/11-cloudtrail-trail-created.png)
+![CloudTrail Trail Created](screenshot/11-cloudtrail-trail-created.png)
 
 ## 5. Configuring Amazon S3 Log Delivery
 
@@ -128,9 +128,9 @@ The logs were delivered in compressed `.json.gz` format.
 
 ### Screenshots
 
-![CloudTrail S3 Log Destination](screenshots/12-cloudtrail-s3-log-destination.png)
+![CloudTrail S3 Log Destination](screenshot/12-cloudtrail-s3-log-destination.png)
 
-![CloudTrail Delivered Log Files](screenshots/13-cloudtrail-delivered-log-files.png)
+![CloudTrail Delivered Log Files](screenshot/13-cloudtrail-delivered-log-files.png)
 
 ## 6. Downloading and Inspecting CloudTrail JSON Logs
 
@@ -156,7 +156,7 @@ This exercise helped me understand how CloudTrail stores detailed records of AWS
 
 ### Screenshot
 
-![CloudTrail JSON Log Event](screenshots/14-cloudtrail-log-event.png)
+![CloudTrail JSON Log Event](screenshot/14-cloudtrail-log-event.png)
 
 ## 7. Verifying CloudTrail Event Records
 
@@ -173,9 +173,9 @@ I also confirmed that:
 
 ### Screenshots
 
-![Event History Log Verification](screenshots/15-event-history-log-verification.png)
+![Event History Log Verification](screenshot/15-event-history-log-verification.png)
 
-![Management Event Selectors](screenshots/16-management-event-selectors.png)
+![Management Event Selectors](screenshot/16-management-event-selectors.png)
 
 ---
 
